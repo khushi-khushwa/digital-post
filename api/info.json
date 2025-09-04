@@ -1,0 +1,183 @@
+{
+  "cards": [
+    {
+      "_id": 1,
+      "name": "Sales",
+      "icon": "FaCartShopping",
+      "amount": 145,
+      "percentage": 0.12,
+      "active": true
+    },
+    {
+      "_id": 2,
+      "name": "Revenue",
+      "icon": "FaUserGroup",
+      "amount": 34,
+      "percentage": 0.12,
+      "active": true
+    },
+    {
+      "_id": 3,
+      "name": "Customers",
+      "icon": "FaSackDollar",
+      "amount": 153,
+      "percentage": 0.23,
+      "active": false
+    }
+   
+  ],
+
+  "news": [
+    {
+      "_id": 1,
+      "img":"https://resize.indiatvnews.com/en/resize/newbucket/400_-/2024/07/breaking-news-template-5-1720141380-1720238248.jpg",
+      "title": "The Impact of Social Media on Adolescent Mental Health: A Systematic Review ",
+      "subtitle": " sit amet consectetur adipisicing elit. Deserunt quo quaerat reprehenderit reiciendis ",
+      "category": "abc"
+    },
+    {
+      "_id": 2,
+      "img": "https://static.toiimg.com/thumb/imgsize-102780,msid-114020430,width-375,resizemode-4/114020430.jpg",
+      "title": "The Impact of Social Media on Adolescent Mental Health: A Systematic Review ",
+      "subtitle": " . Alias temporibus autem maiores aspernatur, culpa debitis tenetur ",
+      "category": "abc"
+    },
+    {
+      "_id": 3,
+      "img": "https://ichef.bbci.co.uk/news/480/cpsprodpb/b0af/live/7e862890-853f-11ef-83dd-fbf1b9732cf0.jpg.webp",
+      "title": "Exploring the Relationship Between Exercise and Cognitive Function in Older Adults ",
+      "subtitle": " Earum impedit exercitationem temporibus iusto maxime nemo quam explicabo ",
+      "category": "abc"
+    },
+    {
+      "_id": 4,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5xyAgJ3i_8aegssFroV8O86Yt1cgQnmhyyw&s",
+      "title": "Mindfulness-Based Stress Reduction in Chronic Pain Management",
+      "subtitle": "voluptate cum porro voluptatem fugiat eum reprehenderit",
+      "category": "abc"
+    },
+    {
+      "_id": 5,
+      "img": "https://akm-img-a-in.tosshub.com/indiatoday/2024-10/cover-image-crop_sixteen_to_nine_749x421_0.jpg?VersionId=hyDWDc5FVgiWDoYc7NxZvH0NDo1azoym&size=730:411",
+      "title": "Evaluating the Effectiveness ",
+      "subtitle": " enim cumque nam ipsum molestias, pariatur voluptatum! Saepe perspiciatis ",
+      "category": "abc"
+    }
+  ],
+  "topselling": [
+    {
+      "_id": 1,
+      "preview": "https://tiimg.tistatic.com/fp/1/007/747/skin-friendly-shrink-resistant-classic-regular-fit-men-cotton-formal-pant--981.jpg",
+      "name": "cumque nam ipsum molestias",
+      "price": 64,
+      "sold": 124
+    },
+    {
+      "_id": 2,
+      "preview": "https://m.media-amazon.com/images/I/61icsCcbdKL.jpg",
+      "name": "cumque nam ipsum molestias",
+      "price": 42,
+      "sold": 98
+    },
+    {
+      "_id": 3,
+      "preview": "https://cdn.caratlane.com/media/catalog/product/J/T/JT01832-1RP9OO_1_lar.jpg",
+      "name": "cumque nam ipsum molestias",
+      "price": 89,
+      "sold": 131
+    },
+    {
+      "_id": 4,
+      "preview": "https://pluss.in/cdn/shop/files/I5A1692-2.jpg?v=1711089981&width=1214",
+      "name": "cumque nam ipsum molestias",
+      "price": 110,
+      "sold": 78
+    },
+    {
+      "_id": 5,
+      "preview": "https://www.griiham.in/cdn/shop/files/Gold-Pated-Classic-temple-Necklace-set-Necklace-Set-Griiham.jpg?v=1724862245",
+      "name": "cumque nam ipsum molestias",
+      "price": 44,
+      "sold": 89
+    }
+  ],
+  "recentsales": [
+    {
+      "_id": 1,
+      "number": "#9743",
+      "customer": "baronda fdbi",
+      "product": "at prasentioum minu",
+      "price": 64,
+      "status": "Approved"
+    },
+    {
+      "_id": 2,
+      "number": "#2495",
+      "customer": "baronda fdbi",
+      "product": "at prasentioum minu",
+      "price": 64,
+      "status": "Rejected"
+    },
+    {
+      "_id": 3,
+      "number": "#15434",
+      "customer": "baronda fdbi",
+      "product": "at prasentioum minu",
+      "price": 183,
+      "status": "Pending"
+    },
+    {
+      "_id": 4,
+      "number": "#0345",
+      "customer": "baronda fdbi",
+      "product": "at prasentioum minu",
+      "price": 128,
+      "status": "Approved"
+    },
+    {
+      "_id": 5,
+      "number": "#4378",
+      "customer": "baronda fdbi",
+      "product": "at prasentioum minu",
+      "price": 943,
+      "status": "Rejected"
+    }
+  ],
+  "recentactivity": [
+    {
+      "_id": 1,
+      "time": "30 min",
+      "color": "green",
+      "content": " Odio vero sed atque in doloribus iure ex",
+      "hightlight": "explicabo officlais"
+    },
+    {
+      "_id": 2,
+      "time": "32 min",
+      "color": "red",
+      "content": " Odio vero sed atque in doloribus iure ex",
+      "hightlight": ""
+    },
+    {
+      "_id": 3,
+      "time": "43 min",
+      "color": "blue",
+      "content": " Odio vero sed atque in doloribus iure ex",
+      "hightlight": ""
+    },
+    {
+      "_id": 4,
+      "time": "19 min",
+      "color": "red",
+      "content": " Odio vero sed atque in doloribus iure ex",
+      "hightlight": ""
+    },
+    {
+      "_id": 5,
+      "time": "32 min",
+      "color": "blue",
+      "content": " Odio vero sed atque in doloribus iure ex",
+      "hightlight": ""
+    }
+  ]
+}

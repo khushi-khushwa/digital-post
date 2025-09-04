@@ -1,0 +1,108 @@
+.figma{
+position: relative;
+top:3rem;
+}
+.n{
+position: relative;
+top:3rem;
+}
+
+.nft{
+position: relative;
+top:3rem;
+}
+
+.aws{
+position: relative;
+top:0px;
+}
+
+.chat{
+position: relative;
+top:1rem;
+}
+
+.seo{
+    position: relative;
+top:0px;
+}
+
+.image-container{
+    display: flex;
+    gap:1.5rem;
+    justify-content: center;
+position: relative;
+}
+
+
+.leftside1{
+    background-color: white;
+    border-radius: 1.5rem;
+    width:15rem;
+    height:5rem;
+        position: absolute;
+        top:0px;
+
+      transform: rotate(10deg);
+      z-index:999;
+}
+
+.leftside2{
+  background:linear-gradient(to right,#be99eefb ,  white);
+  border-radius: 1.5rem;
+    width:15rem;
+    height:5rem;
+    position: absolute;
+    top:3rem;
+  
+     transform: rotate(2deg);
+     z-index:1;
+    
+}
+
+.leftside3{
+
+  position: relative;
+  top:2.4rem;
+  left:2.7rem;
+     transform: rotate(-7deg);
+     
+}
+
+
+
+.rightside1{
+    background-color: white;
+    border-radius: 1.5rem;
+    width:15rem;
+    height:5rem;
+        position: absolute;
+        top:0px;
+
+      transform: rotate(-3deg);
+      z-index:999;
+}
+
+.rightside2{
+  background:linear-gradient(to right,#be99eefb ,  white);
+  border-radius: 1.5rem;
+    width:14rem;
+    height:5rem;
+    position: absolute;
+    top:3.2rem;
+   left:1rem;
+     transform: rotate(-12deg);
+     z-index:1;
+    
+}
+
+.rightside3{
+
+  position: relative;
+  top:3.5rem;
+  left:4rem;
+     transform: rotate(-15deg);
+     
+}
+
+
